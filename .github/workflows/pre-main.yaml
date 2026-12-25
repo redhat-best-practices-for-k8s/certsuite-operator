@@ -38,7 +38,7 @@ jobs:
           chmod +x $CM_BIN
 
       - name: Install Shfmt
-        uses: mfinelli/setup-shfmt@v4
+        uses: mfinelli/setup-shfmt@v5
         with:
           shfmt-version: 3.15.0
 
